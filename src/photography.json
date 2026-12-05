@@ -1,0 +1,1160 @@
+[
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-a4e9-715b-b1bc-c461f0cd3da2/20260522_0020.jpg.webp",
+        "id": "01a2404b-a4e9-715b-b1bc-c461f0cd3da2",
+        "filename": "20260522_0020.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 1781170,
+        "created_at": "2026-12-04T09:03:49Z",
+        "source_sha256": "8d68712c555aa4803ff40e825f56859f6980d2d34442fa3575c4fa6df11cdbe1",
+        "payload_sha256": "320c999d3ef408de7c72c52ef4ef77aa3d1ca042ff8f1499d01f82830dd36eb3",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-793a-7ceb-a130-24b54ec0bbad/20260522_0020.jpg360.webp",
+        "id": "01a2404b-793a-7ceb-a130-24b54ec0bbad",
+        "filename": "20260522_0020.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 26048,
+        "created_at": "2026-12-04T09:03:37Z",
+        "source_sha256": "8d68712c555aa4803ff40e825f56859f6980d2d34442fa3575c4fa6df11cdbe1",
+        "payload_sha256": "3ac188f23f63927041cf89590171579bed8a536d87f43b50297ea17d4751edb3",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/20260522_0020.jpg",
+    "relative_path": "20260522_0020.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-a4aa-76c9-9f85-54f79ea78b88/IMG_0011.jpg.webp",
+        "id": "01a2404b-a4aa-76c9-9f85-54f79ea78b88",
+        "filename": "IMG_0011.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 2529742,
+        "created_at": "2026-12-04T09:03:49Z",
+        "source_sha256": "1a12607bf99b98197a17b7eb7f721cda331893d81c130d5d09a5f8da0e92bf9a",
+        "payload_sha256": "94e7654d6c94c306c6db18f4d6504120b1f0c213e12a2904a88b2ec9173f2ce1",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-7945-7353-9625-45e17badc63d/IMG_0011.jpg360.webp",
+        "id": "01a2404b-7945-7353-9625-45e17badc63d",
+        "filename": "IMG_0011.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 27130,
+        "created_at": "2026-12-04T09:03:38Z",
+        "source_sha256": "1a12607bf99b98197a17b7eb7f721cda331893d81c130d5d09a5f8da0e92bf9a",
+        "payload_sha256": "a102a27ad362c808069387ed6c66c55253f4535a46fd92c0861fdf098f08bbf1",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_0011.jpg",
+    "relative_path": "IMG_0011.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-a8e3-7f90-b05d-a77426a43eeb/IMG_2643.jpg.webp",
+        "id": "01a2404b-a8e3-7f90-b05d-a77426a43eeb",
+        "filename": "IMG_2643.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 3238570,
+        "created_at": "2026-12-04T09:03:50Z",
+        "source_sha256": "58081bcb537c90b9b9e755f7ed587f024799f9275378a7ba0b975806b3ac9fb5",
+        "payload_sha256": "143d731cd455707280639724693a4ec5f023a16983f542703eeeac693f030ba2",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-85c5-715d-b2d7-aa477e248874/IMG_2643.jpg360.webp",
+        "id": "01a2404b-85c5-715d-b2d7-aa477e248874",
+        "filename": "IMG_2643.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 18578,
+        "created_at": "2026-12-04T09:03:41Z",
+        "source_sha256": "58081bcb537c90b9b9e755f7ed587f024799f9275378a7ba0b975806b3ac9fb5",
+        "payload_sha256": "c207ea37bf81e357738ebb567d5379d312507acd2c6318d2ff11d2f3cc4756ca",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_2643.jpg",
+    "relative_path": "IMG_2643.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ab9f-7a09-bdef-b6f95b1cc293/IMG_2645.jpg.webp",
+        "id": "01a2404b-ab9f-7a09-bdef-b6f95b1cc293",
+        "filename": "IMG_2645.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 48402,
+        "created_at": "2026-12-04T09:03:51Z",
+        "source_sha256": "93df69bff155b7033096229757de9a924ebf403ba6d9ed6b61a619383f6ca4e5",
+        "payload_sha256": "579784666b717b7282a762abbcd58fa596ffd85a15699489da7fb041044f459d",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ab2d-7ba2-a630-a83ca0853454/IMG_2645.jpg360.webp",
+        "id": "01a2404b-ab2d-7ba2-a630-a83ca0853454",
+        "filename": "IMG_2645.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 4226,
+        "created_at": "2026-12-04T09:03:50Z",
+        "source_sha256": "93df69bff155b7033096229757de9a924ebf403ba6d9ed6b61a619383f6ca4e5",
+        "payload_sha256": "6b3e5d4d2d6e7f00c656a193706515e94df8f8c72d61ea524e28c90e671c28fd",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_2645.jpg",
+    "relative_path": "IMG_2645.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-b479-7a26-b7bf-b65cf8cac020/IMG_2848.jpg.webp",
+        "id": "01a2404b-b479-7a26-b7bf-b65cf8cac020",
+        "filename": "IMG_2848.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 592986,
+        "created_at": "2026-12-04T09:03:53Z",
+        "source_sha256": "27204805832548fe95a07d098223d1ba5e7c2f061464357b5af2b5b089099f4f",
+        "payload_sha256": "4b8a9ec610d79ba5592174de902a93101bc134dee9082ed1bbdce28e91f0d65e",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-af4b-7cc3-a6fd-413631093c0d/IMG_2848.jpg360.webp",
+        "id": "01a2404b-af4b-7cc3-a6fd-413631093c0d",
+        "filename": "IMG_2848.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 25650,
+        "created_at": "2026-12-04T09:03:51Z",
+        "source_sha256": "27204805832548fe95a07d098223d1ba5e7c2f061464357b5af2b5b089099f4f",
+        "payload_sha256": "49829d19c7724ca9422464f9821d68497e969abb49cafaffff2eefbedb2059f8",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_2848.jpg",
+    "relative_path": "IMG_2848.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-b4bd-7099-9269-697daa4c382b/IMG_2929.jpg.webp",
+        "id": "01a2404b-b4bd-7099-9269-697daa4c382b",
+        "filename": "IMG_2929.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 470572,
+        "created_at": "2026-12-04T09:03:53Z",
+        "source_sha256": "5eaa1c05971f86c12c5ab20925f0451c59b67b8a79eb65cda6f451db4ea0e169",
+        "payload_sha256": "62becc4db34aa4edbd068461b0606d84b050a4b017c9e5cc08845325f34dd88f",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-b49f-7c8f-8fa1-bab535a8c7bd/IMG_2929.jpg360.webp",
+        "id": "01a2404b-b49f-7c8f-8fa1-bab535a8c7bd",
+        "filename": "IMG_2929.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 19582,
+        "created_at": "2026-12-04T09:03:53Z",
+        "source_sha256": "5eaa1c05971f86c12c5ab20925f0451c59b67b8a79eb65cda6f451db4ea0e169",
+        "payload_sha256": "8bf743433de36b575747dcd34df24353e17ba6c7e1663a79910b0a52672410d1",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_2929.jpg",
+    "relative_path": "IMG_2929.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-b5f5-7b8a-85ea-2deec03c261f/IMG_3773.jpg.webp",
+        "id": "01a2404b-b5f5-7b8a-85ea-2deec03c261f",
+        "filename": "IMG_3773.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 173738,
+        "created_at": "2026-12-04T09:03:54Z",
+        "source_sha256": "5d52678239635da41262b522abb77afe0579cad334ec8fa6c7751dded5d42ede",
+        "payload_sha256": "34a0e8c931f3a58b64590156da73a8f9e89068ac58002670ce9d73bab82ed07f",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-b7a7-7f1b-aa18-492473099cb2/IMG_3773.jpg360.webp",
+        "id": "01a2404b-b7a7-7f1b-aa18-492473099cb2",
+        "filename": "IMG_3773.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 17974,
+        "created_at": "2026-12-04T09:03:54Z",
+        "source_sha256": "5d52678239635da41262b522abb77afe0579cad334ec8fa6c7751dded5d42ede",
+        "payload_sha256": "d306f5dd277a6e0f4d0c6f5bc6d7a319a5be52380a43637c5f328f432317161c",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_3773.jpg",
+    "relative_path": "IMG_3773.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-bbdc-7860-9437-9bb0d44135b4/IMG_3851.jpg.webp",
+        "id": "01a2404b-bbdc-7860-9437-9bb0d44135b4",
+        "filename": "IMG_3851.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 328124,
+        "created_at": "2026-12-04T09:03:55Z",
+        "source_sha256": "8e268921ba1194965f1a6cfd4d5864164eced96f46148f9a0d97e4ff002d7ba5",
+        "payload_sha256": "e444d83c32cf51b5c3eb6ab1dd5a143d5dcbc24c06f57f4afa11122a3ab97067",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-b98f-78e8-a995-7ce0f016dc21/IMG_3851.jpg360.webp",
+        "id": "01a2404b-b98f-78e8-a995-7ce0f016dc21",
+        "filename": "IMG_3851.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 18554,
+        "created_at": "2026-12-04T09:03:54Z",
+        "source_sha256": "8e268921ba1194965f1a6cfd4d5864164eced96f46148f9a0d97e4ff002d7ba5",
+        "payload_sha256": "e63db3a9d6452482dd953d7beedc109d981f5f295b13babb12e9900824e6e755",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_3851.jpg",
+    "relative_path": "IMG_3851.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-bb55-7159-b2aa-c255682f95c5/IMG_4309.jpg.webp",
+        "id": "01a2404b-bb55-7159-b2aa-c255682f95c5",
+        "filename": "IMG_4309.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 214000,
+        "created_at": "2026-12-04T09:03:55Z",
+        "source_sha256": "5d0c09d09c1358b1a3a8a499de7c2239f5555537c56a7840c757343548eed2d0",
+        "payload_sha256": "29f93180dd314b0a153cc8d5e4f52909ef4750c076dd196fdd39f41903884e91",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-bb31-74ba-ac41-494e65cdd0a4/IMG_4309.jpg360.webp",
+        "id": "01a2404b-bb31-74ba-ac41-494e65cdd0a4",
+        "filename": "IMG_4309.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 14030,
+        "created_at": "2026-12-04T09:03:54Z",
+        "source_sha256": "5d0c09d09c1358b1a3a8a499de7c2239f5555537c56a7840c757343548eed2d0",
+        "payload_sha256": "8755fa4906963b57db8032212d943c3b2a1741ae82f89591a24efbe70ac7634f",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4309.jpg",
+    "relative_path": "IMG_4309.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-bfc4-745c-bd57-5eddc144bd27/IMG_4432.jpg.webp",
+        "id": "01a2404b-bfc4-745c-bd57-5eddc144bd27",
+        "filename": "IMG_4432.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 917924,
+        "created_at": "2026-12-04T09:03:56Z",
+        "source_sha256": "b2059308c1b3b1fe103d10ca2354b617b4d5a033993330c293cd3e01b9a52324",
+        "payload_sha256": "020d668281cd514253f337070b2a71acfa7441f67b4fd21cb4c5cc698721c571",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-bfe9-7725-afc3-71f5b1827bca/IMG_4432.jpg360.webp",
+        "id": "01a2404b-bfe9-7725-afc3-71f5b1827bca",
+        "filename": "IMG_4432.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 33296,
+        "created_at": "2026-12-04T09:03:56Z",
+        "source_sha256": "b2059308c1b3b1fe103d10ca2354b617b4d5a033993330c293cd3e01b9a52324",
+        "payload_sha256": "414ed7bf5236ae7d951de9099db51dce1e0c748163719e8a9546f3d07d92a5e8",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4432.jpg",
+    "relative_path": "IMG_4432.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c0f1-7157-9725-8cc9385ae0e6/IMG_4450.jpg.webp",
+        "id": "01a2404b-c0f1-7157-9725-8cc9385ae0e6",
+        "filename": "IMG_4450.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 106654,
+        "created_at": "2026-12-04T09:03:56Z",
+        "source_sha256": "bd3bf1c0ed34a801839c3cbe9e6f356cc69ba52cba370fc7d3744bfa59e03bb7",
+        "payload_sha256": "2788cfc107d7e9a6bd3cc94648fcb7397c0becb64054beea6c375a73279883c5",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-bfdd-7d98-ae36-489f7da160e5/IMG_4450.jpg360.webp",
+        "id": "01a2404b-bfdd-7d98-ae36-489f7da160e5",
+        "filename": "IMG_4450.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 8246,
+        "created_at": "2026-12-04T09:03:56Z",
+        "source_sha256": "bd3bf1c0ed34a801839c3cbe9e6f356cc69ba52cba370fc7d3744bfa59e03bb7",
+        "payload_sha256": "9ea4d177d2b91443b561b05f56bfe1f4f638a536e6ce85b19b0ae5bd24284ab2",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4450.jpg",
+    "relative_path": "IMG_4450.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c3ee-76e3-933e-40461d2a1077/IMG_4469.jpg.webp",
+        "id": "01a2404b-c3ee-76e3-933e-40461d2a1077",
+        "filename": "IMG_4469.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 326074,
+        "created_at": "2026-12-04T09:03:57Z",
+        "source_sha256": "4f99758db6de563cb2b9e1561894a37046fcdb7ff9788b7d3e143b739f5a6ae4",
+        "payload_sha256": "8a79230ccc8c0b187620d744e0ae2e0ecd953992a18e93561a6c56666f1bf875",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c2e6-7f37-98b7-e9aad62f72ee/IMG_4469.jpg360.webp",
+        "id": "01a2404b-c2e6-7f37-98b7-e9aad62f72ee",
+        "filename": "IMG_4469.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 15334,
+        "created_at": "2026-12-04T09:03:56Z",
+        "source_sha256": "4f99758db6de563cb2b9e1561894a37046fcdb7ff9788b7d3e143b739f5a6ae4",
+        "payload_sha256": "995154173c6e0412700b38be262f84f077bcda1096398cf6ae6c0e170384c127",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4469.jpg",
+    "relative_path": "IMG_4469.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c723-7ff7-920d-4cfc4d272b18/IMG_4491.jpg.webp",
+        "id": "01a2404b-c723-7ff7-920d-4cfc4d272b18",
+        "filename": "IMG_4491.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 987260,
+        "created_at": "2026-12-04T09:03:57Z",
+        "source_sha256": "3aa542751beeb7d24866d9d90e8be7fc5894b69d90f75a2f93862775adf90428",
+        "payload_sha256": "c6f2b1f95bd769c29794ff3fc4c5e2692bb1199f2b911e7f47c9efc1b891e050",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c645-77a3-a652-475070c9e49d/IMG_4491.jpg360.webp",
+        "id": "01a2404b-c645-77a3-a652-475070c9e49d",
+        "filename": "IMG_4491.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 42002,
+        "created_at": "2026-12-04T09:03:57Z",
+        "source_sha256": "3aa542751beeb7d24866d9d90e8be7fc5894b69d90f75a2f93862775adf90428",
+        "payload_sha256": "75a43e661d4540e3e955a639ed8e892ffde91155dd204d85dc794bcaf4150d8f",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4491.jpg",
+    "relative_path": "IMG_4491.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c824-7370-9cea-2c68652cbe4f/IMG_4533.jpg.webp",
+        "id": "01a2404b-c824-7370-9cea-2c68652cbe4f",
+        "filename": "IMG_4533.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 353216,
+        "created_at": "2026-12-04T09:03:58Z",
+        "source_sha256": "6dafc71ad060d20e65ac775644e14139c8442250a58496bd9921ca7af9c34dd7",
+        "payload_sha256": "d75e8954d2ba1c584234f4cd051d5a326e88ed58748b3d8e56164f9c43608aa4",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c759-7fd0-8c66-16226f22d1e3/IMG_4533.jpg360.webp",
+        "id": "01a2404b-c759-7fd0-8c66-16226f22d1e3",
+        "filename": "IMG_4533.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 16186,
+        "created_at": "2026-12-04T09:03:58Z",
+        "source_sha256": "6dafc71ad060d20e65ac775644e14139c8442250a58496bd9921ca7af9c34dd7",
+        "payload_sha256": "8712f5564e02b63814f7b41d444763cac78addc485d1e8053b820d5292117fb1",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4533.jpg",
+    "relative_path": "IMG_4533.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ca88-7089-9254-d0968160eed0/IMG_4706.jpg.webp",
+        "id": "01a2404b-ca88-7089-9254-d0968160eed0",
+        "filename": "IMG_4706.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 361834,
+        "created_at": "2026-12-04T09:03:58Z",
+        "source_sha256": "49e437d0536e3efdaf5c2eecf9bc6ea5b7ebfcdae3cdc800e5c0339a02a2e567",
+        "payload_sha256": "a6de8aac2c1a421df9cd7d777017f7c587e971de6a15bae8c34297b4eb0e3c10",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-c963-7da4-bd4a-792d89a9cce5/IMG_4706.jpg360.webp",
+        "id": "01a2404b-c963-7da4-bd4a-792d89a9cce5",
+        "filename": "IMG_4706.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 25286,
+        "created_at": "2026-12-04T09:03:58Z",
+        "source_sha256": "49e437d0536e3efdaf5c2eecf9bc6ea5b7ebfcdae3cdc800e5c0339a02a2e567",
+        "payload_sha256": "e84a5789c6785e350154474352c968132a612b4f754d6d296b592179889de5c2",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_4706.jpg",
+    "relative_path": "IMG_4706.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ccc2-7427-8ae5-ce9561f56dd3/IMG_5059.jpg.webp",
+        "id": "01a2404b-ccc2-7427-8ae5-ce9561f56dd3",
+        "filename": "IMG_5059.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 646294,
+        "created_at": "2026-12-04T09:03:59Z",
+        "source_sha256": "ef0b066d2355f0a63fd6c45e5ef53c2e96c059f854b1277c0356a96af28b3c8c",
+        "payload_sha256": "bce53a75155c27e12253bc45757c41fab4041d0f82418abb64e88723e8800839",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-cb11-75aa-adf4-850691348aa9/IMG_5059.jpg360.webp",
+        "id": "01a2404b-cb11-75aa-adf4-850691348aa9",
+        "filename": "IMG_5059.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 22758,
+        "created_at": "2026-12-04T09:03:58Z",
+        "source_sha256": "ef0b066d2355f0a63fd6c45e5ef53c2e96c059f854b1277c0356a96af28b3c8c",
+        "payload_sha256": "3ccada92949e33415f7253109d590cbc496bc376dadbe6817b3ca1a2b13a48e9",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5059.jpg",
+    "relative_path": "IMG_5059.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-cecd-7271-b5c0-a089bbc06fde/IMG_5073.jpg.webp",
+        "id": "01a2404b-cecd-7271-b5c0-a089bbc06fde",
+        "filename": "IMG_5073.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 478946,
+        "created_at": "2026-12-04T09:03:59Z",
+        "source_sha256": "363aa0c19ceea421ed61a413c45e3ccadf00a5d26636ee21593cdae40db26b66",
+        "payload_sha256": "105016fc699a9931736f6aa5031f4e74208f532fa20f6ea6c4405634be9e0062",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-cd77-78aa-a8a4-d48415b7166b/IMG_5073.jpg360.webp",
+        "id": "01a2404b-cd77-78aa-a8a4-d48415b7166b",
+        "filename": "IMG_5073.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 20446,
+        "created_at": "2026-12-04T09:03:59Z",
+        "source_sha256": "363aa0c19ceea421ed61a413c45e3ccadf00a5d26636ee21593cdae40db26b66",
+        "payload_sha256": "9a4ac486e18fe4cf41d6a6ae2692269ab22cca3297cacce8cb2651af252fee86",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5073.jpg",
+    "relative_path": "IMG_5073.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d07f-7a85-a075-831754709403/IMG_5088.jpg.webp",
+        "id": "01a2404b-d07f-7a85-a075-831754709403",
+        "filename": "IMG_5088.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 590830,
+        "created_at": "2026-12-04T09:04:00Z",
+        "source_sha256": "65f940ea75422f159977ecef2607dc6b19b8aebdee19836822e3f32e6ed39b3f",
+        "payload_sha256": "386151e03a60f1102d471a63fc5ce30f7cc8c9a07baf5ce279660e8e48767ea9",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d105-73ec-a0bf-e55a44702d0e/IMG_5088.jpg360.webp",
+        "id": "01a2404b-d105-73ec-a0bf-e55a44702d0e",
+        "filename": "IMG_5088.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 18394,
+        "created_at": "2026-12-04T09:04:00Z",
+        "source_sha256": "65f940ea75422f159977ecef2607dc6b19b8aebdee19836822e3f32e6ed39b3f",
+        "payload_sha256": "a66561ad98c9dfe5a98e476fb99910c7c12a2cb0c457bb1c868280f70c7ac766",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5088.jpg",
+    "relative_path": "IMG_5088.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d304-7b70-949d-99d900ca1c96/IMG_5099.jpg.webp",
+        "id": "01a2404b-d304-7b70-949d-99d900ca1c96",
+        "filename": "IMG_5099.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 452492,
+        "created_at": "2026-12-04T09:04:01Z",
+        "source_sha256": "6946d095dcc73d2cad40abc724dcabf53c14b6b2a55d7b93af35b8995b3d5d9b",
+        "payload_sha256": "ddd32a753b5af29672f9b17e71fa0e29aae60d2cb0eacc1d4feca713339966b2",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d177-799a-91a6-8f2ac369c82c/IMG_5099.jpg360.webp",
+        "id": "01a2404b-d177-799a-91a6-8f2ac369c82c",
+        "filename": "IMG_5099.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 17936,
+        "created_at": "2026-12-04T09:04:00Z",
+        "source_sha256": "6946d095dcc73d2cad40abc724dcabf53c14b6b2a55d7b93af35b8995b3d5d9b",
+        "payload_sha256": "d269924e3e671b6c68a658675a56c31828f34697bb92061bacd8c2904dab4e3e",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5099.jpg",
+    "relative_path": "IMG_5099.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d655-78a3-85a4-413e84832bed/IMG_5121.jpg.webp",
+        "id": "01a2404b-d655-78a3-85a4-413e84832bed",
+        "filename": "IMG_5121.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 939184,
+        "created_at": "2026-12-04T09:04:01Z",
+        "source_sha256": "63c6380b029c37d10ba28d7e10b20f1d39e45df018ae52e57a4e931255bdfcd7",
+        "payload_sha256": "1a5624491db7ace0a05c58d1288c03c3188e353b5fcdc193064db771433f2d37",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d454-7b53-8aaa-fa2ef3ef7eb6/IMG_5121.jpg360.webp",
+        "id": "01a2404b-d454-7b53-8aaa-fa2ef3ef7eb6",
+        "filename": "IMG_5121.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 24698,
+        "created_at": "2026-12-04T09:04:01Z",
+        "source_sha256": "63c6380b029c37d10ba28d7e10b20f1d39e45df018ae52e57a4e931255bdfcd7",
+        "payload_sha256": "cb85ffcd61110eeb747d7b59996aebe8a174bd622765aa1c378451ead93ddc19",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5121.jpg",
+    "relative_path": "IMG_5121.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d857-7c1b-ab05-320f3d636e81/IMG_5166.jpg.webp",
+        "id": "01a2404b-d857-7c1b-ab05-320f3d636e81",
+        "filename": "IMG_5166.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 841410,
+        "created_at": "2026-12-04T09:04:02Z",
+        "source_sha256": "8d7670d59698212ac4f250ef55ac53f1396e91323a61656f955f899c60490ae8",
+        "payload_sha256": "8107c708aa54c1eccbfbfdce3b0e5ff3b9420c580197df3e4e4e2cc75706198b",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d6b2-7dc8-ae67-e52c565ec0fb/IMG_5166.jpg360.webp",
+        "id": "01a2404b-d6b2-7dc8-ae67-e52c565ec0fb",
+        "filename": "IMG_5166.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 22346,
+        "created_at": "2026-12-04T09:04:01Z",
+        "source_sha256": "8d7670d59698212ac4f250ef55ac53f1396e91323a61656f955f899c60490ae8",
+        "payload_sha256": "ed61cc78318a08acc8c31959aff0000c78d6776389c2af87e983a31ae7b2bfd0",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5166.jpg",
+    "relative_path": "IMG_5166.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d858-72e4-8c48-ada7236ece37/IMG_5173.jpg.webp",
+        "id": "01a2404b-d858-72e4-8c48-ada7236ece37",
+        "filename": "IMG_5173.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 171774,
+        "created_at": "2026-12-04T09:04:02Z",
+        "source_sha256": "4f0733153376f6cd6ceea849aaf207cafedcc3cbaad544b17071a7c72b2dce6b",
+        "payload_sha256": "1438e6fc523690e23fae4d2d8edc6a52c63767e836d1522450721136295fa0e8",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-d912-755c-b15c-2a4bab26e822/IMG_5173.jpg360.webp",
+        "id": "01a2404b-d912-755c-b15c-2a4bab26e822",
+        "filename": "IMG_5173.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 12378,
+        "created_at": "2026-12-04T09:04:02Z",
+        "source_sha256": "4f0733153376f6cd6ceea849aaf207cafedcc3cbaad544b17071a7c72b2dce6b",
+        "payload_sha256": "ac67ad7f25de91912765a8d96dabb9c5c3b11f394772da0e33e1aaa0953305dd",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5173.jpg",
+    "relative_path": "IMG_5173.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-dcd2-792e-b6dc-4ac73498b078/IMG_5512.jpg.webp",
+        "id": "01a2404b-dcd2-792e-b6dc-4ac73498b078",
+        "filename": "IMG_5512.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 1001870,
+        "created_at": "2026-12-04T09:04:03Z",
+        "source_sha256": "74068b54dd2beca018b18a047c78ad32b77d43ba971af6de42ba2b9a2fe7f68a",
+        "payload_sha256": "6d5826850ebfc6349b48889b346819b8db414166b99dd94943ff5f2c8de0b2c4",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-db22-7b73-9057-a10b1160d8cd/IMG_5512.jpg360.webp",
+        "id": "01a2404b-db22-7b73-9057-a10b1160d8cd",
+        "filename": "IMG_5512.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 35624,
+        "created_at": "2026-12-04T09:04:03Z",
+        "source_sha256": "74068b54dd2beca018b18a047c78ad32b77d43ba971af6de42ba2b9a2fe7f68a",
+        "payload_sha256": "192be8ed7a3afdc4116169e3eab1a2135d34787aa074acce0f8f13910220e1ff",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5512.jpg",
+    "relative_path": "IMG_5512.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-de56-7b81-8f81-f44da0167627/IMG_5827.jpg.webp",
+        "id": "01a2404b-de56-7b81-8f81-f44da0167627",
+        "filename": "IMG_5827.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 267754,
+        "created_at": "2026-12-04T09:04:03Z",
+        "source_sha256": "4e65361cd14066c05a3a3b4bce02240486eaa1f37b42daf3756e408f2e11224a",
+        "payload_sha256": "651936d6937eb1e5d6777daf61dd2d2afbbbf1b14795df732675df94d4a54933",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-dd2b-7a2c-929a-2fe11a8125f3/IMG_5827.jpg360.webp",
+        "id": "01a2404b-dd2b-7a2c-929a-2fe11a8125f3",
+        "filename": "IMG_5827.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 14212,
+        "created_at": "2026-12-04T09:04:03Z",
+        "source_sha256": "4e65361cd14066c05a3a3b4bce02240486eaa1f37b42daf3756e408f2e11224a",
+        "payload_sha256": "b51218b9f323ae92cb387e6604c1f14bda4662d78c2fd82df901c8316b7a791b",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5827.jpg",
+    "relative_path": "IMG_5827.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-dfee-74dc-bfab-3bf59a765cf3/IMG_5928.jpg.webp",
+        "id": "01a2404b-dfee-74dc-bfab-3bf59a765cf3",
+        "filename": "IMG_5928.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 354636,
+        "created_at": "2026-12-04T09:04:04Z",
+        "source_sha256": "dded27ffc25e69332d0c27b510a69e44ee5255aa33ba7265cd54a0d826684aca",
+        "payload_sha256": "ce63f53f1162631d50c346077fc061c07c44e441f51068a472aea77f8ba5ecc1",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-df75-79cf-a22c-afd954a79b8c/IMG_5928.jpg360.webp",
+        "id": "01a2404b-df75-79cf-a22c-afd954a79b8c",
+        "filename": "IMG_5928.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 14380,
+        "created_at": "2026-12-04T09:04:04Z",
+        "source_sha256": "dded27ffc25e69332d0c27b510a69e44ee5255aa33ba7265cd54a0d826684aca",
+        "payload_sha256": "4f187d93f970d325d1b28708ff571ca9f32d2897bb7be938f984ebab242319fc",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_5928.jpg",
+    "relative_path": "IMG_5928.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e195-7bb4-90ce-8a6a34ade8e0/IMG_6136.jpg.webp",
+        "id": "01a2404b-e195-7bb4-90ce-8a6a34ade8e0",
+        "filename": "IMG_6136.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 251300,
+        "created_at": "2026-12-04T09:04:04Z",
+        "source_sha256": "2969c83c59247347d45e599cb6abfa4e37a5a0000d3253c18ca4e4f51b6477ea",
+        "payload_sha256": "26f6cf322f3a81e51ff1c5213f1b3c53622388ff9ec22fd794697fe67f7b163b",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e14d-70ca-a484-15d7c59fd0ae/IMG_6136.jpg360.webp",
+        "id": "01a2404b-e14d-70ca-a484-15d7c59fd0ae",
+        "filename": "IMG_6136.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 18616,
+        "created_at": "2026-12-04T09:04:04Z",
+        "source_sha256": "2969c83c59247347d45e599cb6abfa4e37a5a0000d3253c18ca4e4f51b6477ea",
+        "payload_sha256": "2421b078705532717ceca73412f7477ea8beca63c4a95f8eb9d8eee7005fb5ae",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_6136.jpg",
+    "relative_path": "IMG_6136.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e265-7073-946a-2a79d6fad909/IMG_6457.jpg.webp",
+        "id": "01a2404b-e265-7073-946a-2a79d6fad909",
+        "filename": "IMG_6457.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 90254,
+        "created_at": "2026-12-04T09:04:04Z",
+        "source_sha256": "b01c81268b44fb56e86b1fbdd4b58a1b6ed9e9d9c9e896c8f593ab0a808300bf",
+        "payload_sha256": "064cb42c47caec82dba8042c41cc2a5da9183df60784f6c7f920768f5f48b96e",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e2a9-7787-85d4-5736b62af050/IMG_6457.jpg360.webp",
+        "id": "01a2404b-e2a9-7787-85d4-5736b62af050",
+        "filename": "IMG_6457.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 5316,
+        "created_at": "2026-12-04T09:04:05Z",
+        "source_sha256": "b01c81268b44fb56e86b1fbdd4b58a1b6ed9e9d9c9e896c8f593ab0a808300bf",
+        "payload_sha256": "5a8223240f564a54983edb23990f3676c70ed2010b3661541247276a7fc3143a",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_6457.jpg",
+    "relative_path": "IMG_6457.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e937-7e63-9e81-0dcd1817ad05/IMG_6726.jpg.webp",
+        "id": "01a2404b-e937-7e63-9e81-0dcd1817ad05",
+        "filename": "IMG_6726.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 1309324,
+        "created_at": "2026-12-04T09:04:07Z",
+        "source_sha256": "170b59aa3f2294626ddf688e68eee6a91e4e1e0c16f16f5166f0425ca6afa0c1",
+        "payload_sha256": "9ba3646fb0edefe774d00ab1c0ac8b9b79396d58a97becea09b1b02b1e298392",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e42e-7801-b926-9e529957d660/IMG_6726.jpg360.webp",
+        "id": "01a2404b-e42e-7801-b926-9e529957d660",
+        "filename": "IMG_6726.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 45052,
+        "created_at": "2026-12-04T09:04:05Z",
+        "source_sha256": "170b59aa3f2294626ddf688e68eee6a91e4e1e0c16f16f5166f0425ca6afa0c1",
+        "payload_sha256": "e1225885f7a4b5823309327be9d3679507fd4eaa8383902620b919e0ff4c2def",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_6726.jpg",
+    "relative_path": "IMG_6726.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e8e2-7fc0-b911-f4fe350271c9/IMG_6809.jpg.webp",
+        "id": "01a2404b-e8e2-7fc0-b911-f4fe350271c9",
+        "filename": "IMG_6809.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 461910,
+        "created_at": "2026-12-04T09:04:06Z",
+        "source_sha256": "fdab86133a09020910c438e8a8fc333dd3e5371e48aa6b48dd54f3eaf3b5c835",
+        "payload_sha256": "d51e3de2b14f21ea2d1f7e2506e5316cd1e87f5292fa2fc2586bf047e51475eb",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e75f-7b12-b98d-7bca12b5bd2b/IMG_6809.jpg360.webp",
+        "id": "01a2404b-e75f-7b12-b98d-7bca12b5bd2b",
+        "filename": "IMG_6809.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 23198,
+        "created_at": "2026-12-04T09:04:06Z",
+        "source_sha256": "fdab86133a09020910c438e8a8fc333dd3e5371e48aa6b48dd54f3eaf3b5c835",
+        "payload_sha256": "b2c9550b72d52656cd9b5e0869cc88e91ffbd83b89be3d887ec0cf69831cc3bc",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_6809.jpg",
+    "relative_path": "IMG_6809.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ea9c-79cc-ab51-824b75b2889c/IMG_6912.jpg.webp",
+        "id": "01a2404b-ea9c-79cc-ab51-824b75b2889c",
+        "filename": "IMG_6912.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 535652,
+        "created_at": "2026-12-04T09:04:07Z",
+        "source_sha256": "6b503fea46db481916fc2c3818f07358849ac5a75093d9fb5a3fd034367cbc0d",
+        "payload_sha256": "00e7aabe9fbfada33df84759507a1d2d060b4ba3f2056b0f96e820b1ac254998",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-e9ed-733a-a6cf-8b9e6eea83c4/IMG_6912.jpg360.webp",
+        "id": "01a2404b-e9ed-733a-a6cf-8b9e6eea83c4",
+        "filename": "IMG_6912.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 29190,
+        "created_at": "2026-12-04T09:04:07Z",
+        "source_sha256": "6b503fea46db481916fc2c3818f07358849ac5a75093d9fb5a3fd034367cbc0d",
+        "payload_sha256": "c883f026a0ba8401236279690304c2cfbe22d3fd6c3b82a151496c81375908ee",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_6912.jpg",
+    "relative_path": "IMG_6912.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ed34-741e-bb33-087bdf6df896/IMG_7101.jpg.webp",
+        "id": "01a2404b-ed34-741e-bb33-087bdf6df896",
+        "filename": "IMG_7101.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 148932,
+        "created_at": "2026-12-04T09:04:07Z",
+        "source_sha256": "031d8408434186d792061fc48d25a5d15bd68573ed076391d3528b9fa86301be",
+        "payload_sha256": "91c631a7e878475076ed6678854bade317d54954c79bfa252fd958be253fb492",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-edef-7964-86e7-c4dbbff98ec4/IMG_7101.jpg360.webp",
+        "id": "01a2404b-edef-7964-86e7-c4dbbff98ec4",
+        "filename": "IMG_7101.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 12396,
+        "created_at": "2026-12-04T09:04:07Z",
+        "source_sha256": "031d8408434186d792061fc48d25a5d15bd68573ed076391d3528b9fa86301be",
+        "payload_sha256": "b49aca93c37bd6b36c94ba3bb71df8c648cf8cfdbedf9e355c5fc97b6ebfb3b9",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_7101.jpg",
+    "relative_path": "IMG_7101.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ef5d-78f6-98c1-80b1dc268c90/IMG_7121.jpg.webp",
+        "id": "01a2404b-ef5d-78f6-98c1-80b1dc268c90",
+        "filename": "IMG_7121.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 221184,
+        "created_at": "2026-12-04T09:04:08Z",
+        "source_sha256": "a844027a0c406ef891d1a64f2a7cef9b65cb74f42ee59e4c6cad7a9c112d3332",
+        "payload_sha256": "d4d9e2b94b79442f237002d076af619c613372418e361f855606c850b4ff574d",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-ef2f-7743-b607-d0b5bb2a06f1/IMG_7121.jpg360.webp",
+        "id": "01a2404b-ef2f-7743-b607-d0b5bb2a06f1",
+        "filename": "IMG_7121.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 13390,
+        "created_at": "2026-12-04T09:04:08Z",
+        "source_sha256": "a844027a0c406ef891d1a64f2a7cef9b65cb74f42ee59e4c6cad7a9c112d3332",
+        "payload_sha256": "3ce5325d87ade8b20583d1cd7f2ce67b691eddce6481cf0a9d0f986d0f1d78b6",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_7121.jpg",
+    "relative_path": "IMG_7121.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f10b-7b5b-a869-be3c558e7bec/IMG_7155.jpg.webp",
+        "id": "01a2404b-f10b-7b5b-a869-be3c558e7bec",
+        "filename": "IMG_7155.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 285844,
+        "created_at": "2026-12-04T09:04:08Z",
+        "source_sha256": "94f2e7c9a3d846e40a367b54e343f5f8fc68e0b55b17ec6460f21080aa8056b1",
+        "payload_sha256": "d289a231d978553608653af8d949502bd30c75bfe9ba9419c0e085e550fbb508",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f0a5-76ab-a9b5-8a2a3c7aba0e/IMG_7155.jpg360.webp",
+        "id": "01a2404b-f0a5-76ab-a9b5-8a2a3c7aba0e",
+        "filename": "IMG_7155.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 15138,
+        "created_at": "2026-12-04T09:04:08Z",
+        "source_sha256": "94f2e7c9a3d846e40a367b54e343f5f8fc68e0b55b17ec6460f21080aa8056b1",
+        "payload_sha256": "06fe56783072e4fe93dfe1ff1ffb26611f0f16c10dd1bb2dcd4ee3c4dab10582",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_7155.jpg",
+    "relative_path": "IMG_7155.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f512-746a-affd-cda0900cc389/IMG_7214.jpg.webp",
+        "id": "01a2404b-f512-746a-affd-cda0900cc389",
+        "filename": "IMG_7214.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 448822,
+        "created_at": "2026-12-04T09:04:09Z",
+        "source_sha256": "aee698add00433c30b142645e9dde0f64cd3501ec2cee64fb7db45ebd44d7de6",
+        "payload_sha256": "11d4023e6ec7919845beb7be68ca3e514a56ab06220b3dfe2d98df7aa013f1e9",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f246-7ded-ab95-02ce511ea69e/IMG_7214.jpg360.webp",
+        "id": "01a2404b-f246-7ded-ab95-02ce511ea69e",
+        "filename": "IMG_7214.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 25164,
+        "created_at": "2026-12-04T09:04:08Z",
+        "source_sha256": "aee698add00433c30b142645e9dde0f64cd3501ec2cee64fb7db45ebd44d7de6",
+        "payload_sha256": "91991cde4d71e9217ceabca66e5b664d5f129696c123c33ec0358b6f76b26601",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_7214.jpg",
+    "relative_path": "IMG_7214.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f47e-7dca-92ae-e47b6463a86b/IMG_7993.jpg.webp",
+        "id": "01a2404b-f47e-7dca-92ae-e47b6463a86b",
+        "filename": "IMG_7993.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 141986,
+        "created_at": "2026-12-04T09:04:09Z",
+        "source_sha256": "ab9b6005565f5bbfd76ab37a36bb88d859f08279e08b71ad86e9470501b65510",
+        "payload_sha256": "1289bc31b7cc3786464b4d73e3d6ef645cc6d8d0b4f736973efa99f8c0436c87",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f473-7502-b756-85d9e4482127/IMG_7993.jpg360.webp",
+        "id": "01a2404b-f473-7502-b756-85d9e4482127",
+        "filename": "IMG_7993.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 8238,
+        "created_at": "2026-12-04T09:04:09Z",
+        "source_sha256": "ab9b6005565f5bbfd76ab37a36bb88d859f08279e08b71ad86e9470501b65510",
+        "payload_sha256": "a46f386ab5884b80d64245b8b958b2175a8dd2c71deb4dcd03a0b412b9d76dba",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_7993.jpg",
+    "relative_path": "IMG_7993.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f81d-7d1e-afa6-b752384f7300/IMG_9478.jpg.webp",
+        "id": "01a2404b-f81d-7d1e-afa6-b752384f7300",
+        "filename": "IMG_9478.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 1017138,
+        "created_at": "2026-12-04T09:04:10Z",
+        "source_sha256": "54b1e6b18a275231d689254b6f895d1799552e21d9826ae62e42df477f8d25e5",
+        "payload_sha256": "61a005860123398729913c7e0d23d3fcffa007fc7b09661aea1cfd0d56512196",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f824-707b-9135-d2d48eababb5/IMG_9478.jpg360.webp",
+        "id": "01a2404b-f824-707b-9135-d2d48eababb5",
+        "filename": "IMG_9478.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 28532,
+        "created_at": "2026-12-04T09:04:10Z",
+        "source_sha256": "54b1e6b18a275231d689254b6f895d1799552e21d9826ae62e42df477f8d25e5",
+        "payload_sha256": "6e6bd06d705eac768749ca9deb155389e4539a8efc0e7fa6dcf10354c1cf5eb5",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_9478.jpg",
+    "relative_path": "IMG_9478.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404c-0551-71d4-bf91-1b4dfe60fc71/IMG_9603.jpg.webp",
+        "id": "01a2404c-0551-71d4-bf91-1b4dfe60fc71",
+        "filename": "IMG_9603.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 1590296,
+        "created_at": "2026-12-04T09:04:13Z",
+        "source_sha256": "bacd06ea00fe29d6a3da119949ef01956a15eb60aec303df405a259da1deeccc",
+        "payload_sha256": "2e0442d34efe3262444e235fa10a0fdffab639daca583ec2a4702b974ebea41f",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-f9ee-7354-b376-ac94e3b4de5a/IMG_9603.jpg360.webp",
+        "id": "01a2404b-f9ee-7354-b376-ac94e3b4de5a",
+        "filename": "IMG_9603.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 36060,
+        "created_at": "2026-12-04T09:04:10Z",
+        "source_sha256": "bacd06ea00fe29d6a3da119949ef01956a15eb60aec303df405a259da1deeccc",
+        "payload_sha256": "66e1bb0485cfeb5facffbdb9e80fbcd9906b4fbe5e068472785457c45cc048e1",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_9603.jpg",
+    "relative_path": "IMG_9603.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-fcb1-7bc1-9f8d-d0aad891aab4/IMG_9833.jpg.webp",
+        "id": "01a2404b-fcb1-7bc1-9f8d-d0aad891aab4",
+        "filename": "IMG_9833.jpg.webp",
+        "content_type": "image/webp",
+        "optimised": "full",
+        "size": 295766,
+        "created_at": "2026-12-04T09:04:11Z",
+        "source_sha256": "656b8476fddae924d9a87cb524d5b5849b1b172ea5d0e8326f2e57be54ab9499",
+        "payload_sha256": "671504d1aa73d28a443eb426420f76bdc4b605fdfe10a72771a803bde94e6701",
+        "reused": true
+      },
+      {
+        "url": "https://cdn.hackclub.com/01a2404b-fbb7-70c4-8f37-07c3cd2d967b/IMG_9833.jpg360.webp",
+        "id": "01a2404b-fbb7-70c4-8f37-07c3cd2d967b",
+        "filename": "IMG_9833.jpg360.webp",
+        "content_type": "image/webp",
+        "optimised": "360",
+        "size": 15730,
+        "created_at": "2026-12-04T09:04:11Z",
+        "source_sha256": "656b8476fddae924d9a87cb524d5b5849b1b172ea5d0e8326f2e57be54ab9499",
+        "payload_sha256": "853780d2e342435825a02b219ae73c50a90e70b10b4b91d706d9ad0d27013d9a",
+        "reused": true
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/IMG_9833.jpg",
+    "relative_path": "IMG_9833.jpg"
+  },
+  {
+    "optimised": [
+      {
+        "url": "https://cdn.hackclub.com/01a24054-734f-70d1-8edf-779c64f59928/readme.md",
+        "id": "01a24054-734f-70d1-8edf-779c64f59928",
+        "filename": "readme.md",
+        "content_type": "text/markdown",
+        "optimised": "none",
+        "size": 493,
+        "created_at": "2026-12-04T09:13:26Z",
+        "source_sha256": "0dcafb32411c120a728886b864ded467ff93883a9f9d4970d16d9e1e2611594b",
+        "payload_sha256": "0dcafb32411c120a728886b864ded467ff93883a9f9d4970d16d9e1e2611594b",
+        "reused": false
+      }
+    ],
+    "path": "/Users/louisb/Documents/code/sitev3/photos/readme.md",
+    "relative_path": "readme.md"
+  }
+]

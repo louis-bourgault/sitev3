@@ -1,0 +1,45 @@
+---
+import Bloglayout from "./bloglayout.astro"
+
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+
+
+
+
+---
+
+<head>
+    <title>Blog | Louis Bourgault du Coudray</title>
+    <meta charset="utf-8">
+</head>
+
+<Bloglayout>
+    <div class="maincol">
+        <h1>Blog</h1>
+        <ul>
+            {posts.map((post) => (
+              <li>
+                {/* post.id is automatically generated from the filename */}
+                <a href={`/blog/${post.id}/`}>
+                  <h2>{post.data.title}</h2>
+                </a>
+                <time datetime={post.data.date.toISOString()}>
+                  {post.data.date.toLocaleDateString()}
+                </time>
+                {post.data.description && <p>{post.data.description}</p>}
+              </li>
+            ))}
+          </ul>
+    </div>
+</Bloglayout>
+
+<style>
+    li {
+        list-style-type: none;
+        margin-bottom: 1rem;
+    }
+</style>

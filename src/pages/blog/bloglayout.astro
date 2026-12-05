@@ -1,0 +1,260 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="canvas" aria-hidden="true"></canvas>
+
+    <div class="page">
+      <header class="head">
+        <a href="/">Home</a>
+        <a href="/photography">Photography</a>
+        <a href="/blog">Blog</a>
+        <a href="/contact">Contact</a>
+      </header>
+
+      <slot />
+      <footer>
+        <p>&copy Louis Bourgault du Coudray</p>
+        <br />
+      </footer>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  .head {
+    height: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    min-width: 400px;
+    margin: 0 auto;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    max-height: 50vh;
+    width: auto;
+  }
+
+  a {
+    text-decoration: none;
+    color: #8d6d91;
+  }
+
+  footer {
+    display: flex;
+    justify-content: center;
+    color: #8d6d91;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #1e281d;
+    font-family: "PT Serif", serif;
+    overflow-y: auto;
+    color: #f1f0e9;
+  }
+
+  .page {
+    position: relative;
+    z-index: 1;
+  }
+
+  .maincol {
+    width: 70%;
+    min-width: 400px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    padding-top: 2rem;
+    color: #78ba8b;
+    font-size: 5rem;
+  }
+
+  @media (max-width: 920px) {
+    .hero {
+      flex-direction: column-reverse;
+    }
+
+    .rightside {
+      padding-top: 1.5rem;
+      align-items: center;
+    }
+    h1 {
+      font-size: 3rem;
+    }
+  }
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  html::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  html {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  #canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+</style>
+
+<script>
+  const canvas = document.querySelector<HTMLCanvasElement>("#canvas");
+  const content = document.querySelector<HTMLElement>(".maincol");
+  const minCanvasViewportWidth = 768;
+
+  function loadImage(src: string): Promise<HTMLImageElement> {
+    return new Promise((resolve, reject) => {
+      const image = new Image();
+      image.onload = () => resolve(image);
+      image.onerror = () => reject(new Error(`Failed to load image: ${src}`));
+      image.src = src;
+    });
+  }
+
+  async function initializeCanvas() {
+    if (!canvas || !content) return;
+
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    let bg1: HTMLImageElement;
+    let bg2: HTMLImageElement;
+    try {
+      [bg1, bg2] = await Promise.all([
+        loadImage("/bg1.webp"),
+        loadImage("/bg2.webp"),
+      ]);
+    } catch (error) {
+      console.error("Could not load blog background artwork.", error);
+      return;
+    }
+
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    let flipped = false;
+    let animationTimer: number | undefined;
+
+    const drawGutterImage = (
+      image: HTMLImageElement,
+      gutterLeft: number,
+      gutterWidth: number,
+      viewportHeight: number,
+    ) => {
+      if (gutterWidth <= 0 || viewportHeight <= 0) return;
+
+      const scale = Math.min(
+        1,
+        gutterWidth / image.naturalWidth,
+        viewportHeight / image.naturalHeight,
+      );
+      const width = image.naturalWidth * scale;
+      const height = image.naturalHeight * scale;
+      const x = gutterLeft + (gutterWidth - width) / 2;
+      const y = (viewportHeight - height) / 2;
+      ctx.drawImage(image, x, y, width, height);
+    };
+
+    const drawFrame = () => {
+      const viewportWidth = window.innerWidth;
+      const viewportHeight = window.innerHeight;
+      const contentBounds = content.getBoundingClientRect();
+      const leftGutter = Math.max(0, contentBounds.left);
+      const rightGutterLeft = Math.min(viewportWidth, contentBounds.right);
+      const rightGutter = Math.max(0, viewportWidth - rightGutterLeft);
+
+      ctx.clearRect(0, 0, viewportWidth, viewportHeight);
+      drawGutterImage(
+        flipped ? bg2 : bg1,
+        0,
+        leftGutter,
+        viewportHeight,
+      );
+      drawGutterImage(
+        flipped ? bg1 : bg2,
+        rightGutterLeft,
+        rightGutter,
+        viewportHeight,
+      );
+    };
+
+    const resize = () => {
+      if (window.innerWidth < minCanvasViewportWidth) {
+        stopAnimation();
+        canvas.width = 0;
+        canvas.height = 0;
+        return;
+      }
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(window.innerWidth * dpr);
+      canvas.height = Math.round(window.innerHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      drawFrame();
+      startAnimation();
+    };
+
+    const stopAnimation = () => {
+      if (animationTimer !== undefined) {
+        window.clearInterval(animationTimer);
+        animationTimer = undefined;
+      }
+    };
+
+    const startAnimation = () => {
+      if (
+        prefersReducedMotion ||
+        document.hidden ||
+        window.innerWidth < minCanvasViewportWidth ||
+        animationTimer !== undefined
+      ) {
+        return;
+      }
+
+      animationTimer = window.setInterval(() => {
+        flipped = !flipped;
+        drawFrame();
+      }, 1000);
+    };
+
+    window.addEventListener("resize", resize);
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        stopAnimation();
+      } else {
+        startAnimation();
+      }
+    });
+
+    resize();
+  }
+
+  void initializeCanvas();
+</script>

@@ -2,8 +2,19 @@
 import Layout from "../layout.astro";
 import Project from "../components/project.astro";
 import Language from "../components/language.astro";
-import Photos from "../photos.json";
+import Photography from "../photography.json";
 import GithubIcon from "../components/github.astro";
+
+const photos = Photography.flatMap((photo) => {
+  const thumbnail = photo.optimised.find((image) => image.optimised === "360");
+  const full = photo.optimised.find((image) => image.optimised === "full");
+
+  if (!thumbnail || !full || !thumbnail.content_type.startsWith("image/")) {
+    return [];
+  }
+
+  return [thumbnail.url];
+});
 ---
 <head>
   <title>Louis Bourgault du Coudray</title>
@@ -21,20 +32,21 @@ import GithubIcon from "../components/github.astro";
             <GithubIcon />
           </a>
         </h1>
-        <p>High school student, hacker, and various other things</p>
+        <p>Recent high school graduate, builder, writer</p>
       </div>
       <div class="rightside">
         <img src="/me.jpeg" id="me" alt="A photo of me" />
       </div>
     </div>
     <section title="code-hardware">
-      <h2>Code and Hardware</h2>
+      <h2>Code, Hardware and Design</h2>
       <div class="projects">
         <Project
           name="ferretboard"
           description="A project for Hack Club Macondo, making a simple RP2040 game console with a screen and custom PCB"
           imageURL="https://cdn.hackclub.com/019e7801-46d1-7f5f-9918-96e331bf3d2e/Screenshot%202026-05-17%20at%2016.31.14.png"
           imageAlt="The case design in Fusion 360"
+          suppDesc="Currently working on a version 2 with a better chip and more features"
           link="https://github.com/louis-bourgault/macondo-games"
         />
         <Project
@@ -45,10 +57,26 @@ import GithubIcon from "../components/github.astro";
           link="https://github.com/louis-bourgault/keyboard"
         />
         <Project
+          name="mini-midi"
+          description="a tiny bank of dials and buttons for ableton"
+          suppDesc="in progress"
+          link="https://github.com/louis-bourgault/mini-midi"
+          imageURL="https://cdn.hackclub.com/01a2405a-40a3-70d2-812b-147997b5e8ea/mini-midi.png720.webp"
+          imageAlt="The PCB, in the design phase"
+        />
+        <Project
+          name="folia-pedal"
+          description="a page turner and midi input pedal for forscore and ableton, for hack club phantom"
+          suppDesc="in progress"
+          link="https://github.com/louis-bourgault/turner-pedal"
+          imageURL="https://cdn.hackclub.com/01a2405d-9fd8-78fd-a7dd-5947ebe72c64/partsv1.jpeg720.webp"
+          imageAlt="The pedal, with the parts laid out separately"
+        />
+        <Project
           name="photo-map"
           description="a photo map platform (somewhat akin to google photos map view) but with a blogging component. hack club macondo project"
           imageURL="https://cdn.hackclub.com/019e6e98-b084-747c-84a8-35d4ebd56de8/Screenshot%202026-05-25%20at%2021.12.42.png"
-          imageALT="two pins on a map"
+          imageAlt="two pins on a map"
           link="https://github.com/louis-bourgault/photo-map"
         />
       </div>
@@ -64,6 +92,7 @@ import GithubIcon from "../components/github.astro";
           image="/svelte.png"
         />
         <Language name="Astro (this website!)" image="/astro.png" />
+        <Language name="C (currently learning)" image="/c.png" />
       </div>
     </section>
     <br>
@@ -79,14 +108,39 @@ import GithubIcon from "../components/github.astro";
       </div>
       <div class="top-photos">
         {
-          Photos.top.map((photo, index) => (
-            <img src={photo.thumbnail} loading="lazy" />
+          photos.slice(0, 12).map((thumbnail) => (
+            <img src={thumbnail} loading="lazy" />
           ))
         }
       </div>
       
     </section>
+
+    <section title="stuff">
+      <h2>Other stuff I do:</h2>
+      <ul>
+        <li>Playing the piano accordion</li>
+        <li>Playing around with Ableton</li>
+        <li>Fiction and nonfiction writing. I've not done it that much because of school, but am getting back into it now!</li>
+      </ul>
+    </section>
+    <section title="now">
+      <h2>What I'm doing now:</h2>
+      <ul>
+        <li>Trying to learn French for travel and study overseas</li>
+        <li>Working on personal projects with Hack Club Phantom</li>
+        <li>Learning Ableton and music production</li>
+        <li>Getting my drivers licence</li>
+        <li>Getting ready to move out to uni</li>
+        <li>Playing some Silksong <em>(shaw!)</em></li>
+      </ul>
+      
+    </section>
   </div>
+
+
+
+
 
   <br class="top" />
 </Layout>

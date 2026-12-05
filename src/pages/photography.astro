@@ -1,6 +1,17 @@
 ---
 import Layout from "../layout.astro";
-import Photos from "../photos.json";
+import Photography from "../photography.json";
+
+const photos = Photography.flatMap((photo) => {
+  const thumbnail = photo.optimised.find((image) => image.optimised === "360");
+  const full = photo.optimised.find((image) => image.optimised === "full");
+
+  if (!thumbnail || !full || !thumbnail.content_type.startsWith("image/")) {
+    return [];
+  }
+
+  return [{ thumbnail: thumbnail.url, high_res: full.url }];
+});
 ---
 
 <head>
@@ -14,7 +25,7 @@ import Photos from "../photos.json";
     <br />
     <div class="photos">
       {
-        Photos.all.map((photo, index) => (
+        photos.map((photo, index) => (
           <img
             src={photo.thumbnail}
             loading="lazy"

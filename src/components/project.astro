@@ -1,5 +1,5 @@
 ---
-const { name, description, link, imageURL, imageAlt } = Astro.props;
+const { name, description, link, imageURL, imageAlt, suppDesc = "" } = Astro.props;
 ---
 
 <div class="project-tile">
@@ -8,7 +8,7 @@ const { name, description, link, imageURL, imageAlt } = Astro.props;
     <img src={imageURL} alt={imageAlt} />
   </div>
   <p>{description}</p>
-
+  <p><em>{suppDesc}</em></p>
   <a href={link} target="_blank">Go to Project</a>
   <br />
 </div>

@@ -1,0 +1,28 @@
+media:
+  - name: blog_media
+    label: Blog Media
+    input: src/assets/blog
+    output: ../../assets/blog
+    categories: [image]
+
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: src/content/blog
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
+      - name: date
+        type: date
+      - name: cover # Optional: if you want a hero/thumbnail image
+        type: image
+        required: false
+        options:
+          media: blog_media
+      - name: body
+        type: rich-text
+        options:
+          media: blog_media

@@ -13,6 +13,9 @@ content:
     fields:
       - name: title
         type: string
+      - name: draft
+        type: boolean
+        required: false
       - name: description
         type: string
       - name: date

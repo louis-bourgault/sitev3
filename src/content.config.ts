@@ -8,7 +8,9 @@ const blog = defineCollection({
       title: z.string(),
       description: z.string().optional(),
       date: z.coerce.date(),
+      draft: z.boolean().optional(),
     }),
+
 });
 
 export const collections = { blog };
